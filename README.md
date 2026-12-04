@@ -126,7 +126,7 @@ For Project 2, Group 6 created and tested an interactive Figma prototype for Cam
 
 ### Justin Williams
 
- No submission
+ See [Justin Williams' Project 3](Project3/JustinWilliams/Project3_Justin_Williams_Correction.md)
 
 ## Project 4
 
