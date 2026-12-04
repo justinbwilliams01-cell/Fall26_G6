@@ -1,27 +1,41 @@
-Justin Williams
+# Project 5 — Meeting 2 Minutes
 
-# Project 2 – Meeting 2 Minutes
+**Project:** CampusConnect  
+**Course:** CSCI 4221 Software Engineering  
+**Date:** November 30, 2026  
+**Time:** 4:00 PM – 6:00 PM
 
-**Date:** October 4, 2026  
-**Time:** 4:00 PM–6:00 PM  
-**Members Present:** Justin Williams, Javian Mack, and Demetric Noble
+**Members Present:**
+- Justin Williams
+- Javian Mack
+- Demetric Noble
 
-## Topics Discussed
+### Topics Discussed
 
-During our second meeting, the group went through the CampusConnect prototype together. We checked each screen and compared the prototype with the project requirements. We made sure the prototype included student accounts, campus event listings, event details, organization information, academic resources, notifications, and student profiles.
+The group continued working toward completion of the CampusConnect application. The focus was on improving application functionality, reviewing its interface, and making sure the final product supported the requirements established in previous projects.
 
-We also tested the buttons and navigation to make sure users could move between the different screens. The group confirmed that the main features were included and discussed the remaining documentation that needed to be completed.
+The team discussed campus event listings, event information, user navigation, and notification functionality. Attention was also given to testing interactive features and reviewing documentation.
 
-## Product Backlog Update
+### Assigned Roles and Responsibilities
 
-| PBI | Status | Sprint | Estimate | Assigned To | Reviewer |
-|---|---|---|---|---|---|
-| Review all required prototype screens | Completed | Sprint 1 | 1 hour | All team members | All team members |
-| Test prototype buttons and navigation | Completed | Sprint 1 | 1 hour | Javian Mack | All team members |
-| Review the layout and visual consistency | Completed | Sprint 1 | 1 hour | Demetric Noble | Justin Williams and Javian Mack |
-| Document user types and usage | Not Started | Sprint 1 | 1 hour | Justin Williams | Demetric Noble |
-| Finish repository documentation | In Progress | Sprint 1 | 2 hours | Justin Williams | All team members |
+**Justin Williams — Project Manager**
+- Monitor progress toward the final deadline.
+- Review the upcoming-event notification requirements.
+- Check that project tasks are being completed.
+- Coordinate final documentation updates.
 
-## Meeting Outcome
+**Javian Mack — Technical Lead / Developer**
+- Continue reviewing and improving application functionality.
+- Check navigation and interactive features.
+- Troubleshoot any remaining development issues.
+- Assist with application testing.
 
-The group confirmed that the prototype contained the required screens and features. The remaining work focused mainly on completing the documentation, adding the prototype link, and preparing the repository for submission.
+**Demetric Noble — UI/UX Designer / Documentation Lead**
+- Review screen layouts and visual consistency.
+- Check navigation and overall usability.
+- Identify possible interface improvements.
+- Help organize and update project documentation.
+
+### Next Steps
+
+Continue final testing, address remaining issues, and prepare the application and documentation for submission.

@@ -1,31 +1,41 @@
-Justin Williams
+# Project 5 — Meeting 1 Minutes
 
-# Project 2 – Meeting 1 Minutes
+**Project:** CampusConnect  
+**Course:** CSCI 4221 Software Engineering  
+**Date:** November 27, 2026  
+**Time:** 4:00 PM – 6:00 PM
 
-**Date:** September 30, 2026
+**Members Present:**
+- Justin Williams
+- Javian Mack
+- Demetric Noble
 
-**Meeting Time:** 6:00 PM–8:00 PM
+### Topics Discussed
 
-**Members Present:** Justin Williams, Javian Mack, and Demetric Noble
+The group met to work on finalizing the CampusConnect application for Project 5. The discussion focused on reviewing the work completed in Projects 1–4 and determining what needed to be incorporated into the final application.
 
-## Topics Discussed
+The team reviewed the product vision, application prototype, user requirements, and system architecture. The main goal was to prepare the application for final development, testing, and submission.
 
-- Discussed the main screen and the major screens that will appear after users click different options.
-- Discussed the types of users who will use CampusConnect and how they will use it.
-- Discussed and assigned the tasks for Project 2.
+### Assigned Roles and Responsibilities
 
-## Product Backlog
+**Justin Williams — Project Manager**
+- Organize the remaining Project 5 tasks.
+- Review project requirements and deadlines.
+- Coordinate communication between group members.
+- Help prepare the final project documentation.
 
-| PBI | Status | Sprint | Estimate | Assigned To | Reviewer |
-|---|---|---|---|---|---|
-| Discuss CampusConnect users and required features | Completed | Sprint 1 | 2 hours | All team members | All team members |
-| Plan the main screen and major application screens | Completed | Sprint 1 | 2 hours | Javian Mack | All team members |
-| Develop the interactive Figma prototype | In Progress | Sprint 1 | 4 hours | Javian Mack | All team members |
-| Review prototype layout and navigation | Not Started | Sprint 1 | 1 hour | All team members | All team members |
-| Document user types and usage | Not Started | Sprint 1 | 1 hour | Justin Williams | Demetric Noble |
+**Javian Mack — Technical Lead / Developer**
+- Review the application's existing functionality.
+- Work on implementing and improving application features.
+- Address technical issues affecting the final application.
+- Assist with testing.
 
-## Decisions Made
+**Demetric Noble — UI/UX Designer / Documentation Lead**
+- Review the application layout and navigation.
+- Compare the design with the earlier prototype.
+- Identify areas needing interface improvements.
+- Assist with organizing supporting documentation.
 
-- The team agreed on the required features and screens for CampusConnect.
-- The group decided to work together on planning and reviewing the prototype.
-- Progress would be reviewed during the next Scrum meeting.
+### Next Steps
+
+Continue finalizing the CampusConnect application, review the remaining requirements, and prepare for the next team meeting.

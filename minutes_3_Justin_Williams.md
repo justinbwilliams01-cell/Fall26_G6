@@ -1,30 +1,43 @@
-Justin Williams
+# Project 5 — Meeting 3 Minutes
 
-# Project 2 – Meeting 3 Minutes
+**Project:** CampusConnect  
+**Course:** CSCI 4221 Software Engineering  
+**Date:** December 2, 2026  
+**Time:** 4:00 PM – 6:00 PM
 
-**Date:** October 8, 2026  
-**Time:** 5:00 PM–7:00 PM  
-**Members Present:** Justin Williams, Javian Mack, and Demetric Noble
+**Members Present:**
+- Justin Williams
+- Javian Mack
+- Demetric Noble
 
-## Topics Discussed
+### Topics Discussed
 
-During our third meeting, the group completed a final review of the CampusConnect prototype. We tested the prototype again from the bottom to the top to make sure every screen, button, and feature worked correctly.
+The group met to continue finalizing the CampusConnect application before the Project 5 deadline.
 
-The group checked the student account screens, home screen, campus event listings, event details, student organization information, academic resources, notifications, and student profile. We also reviewed the project requirements to make sure the prototype was ready for submission.
+The primary focus was reviewing application functionality, checking the final documentation, and preparing the GitHub repository for submission.
 
-## Product Backlog Update
+The team discussed the application's event listings, event details, reminder functionality, and the importance of having working interactive features.
 
-| PBI | Status | Sprint | Estimate | Assigned To | Reviewer |
-|---|---|---|---|---|---|
-| Complete the interactive CampusConnect prototype | Completed | Sprint 1 | 4 hours | Javian Mack | Justin Williams and Demetric Noble |
-| Review all required screens and features | Completed | Sprint 1 | 1 hour | All team members | All team members |
-| Perform final button and navigation testing | Completed | Sprint 1 | 1 hour | All team members | All team members |
-| Review the layout and visual consistency | Completed | Sprint 1 | 1 hour | Demetric Noble | Justin Williams and Javian Mack |
-| Document user types and usage | Completed | Sprint 1 | 1 hour | Justin Williams | Demetric Noble |
-| Complete the product backlog | Completed | Sprint 1 | 1 hour | Justin Williams | Javian Mack |
-| Complete the meeting minutes | Completed | Sprint 1 | 2 hours | Justin Williams | All team members |
-| Add the Figma link and final files to GitHub | In Progress | Sprint 1 | 30 minutes | All team members | All team members |
+### Assigned Roles and Responsibilities
 
-## Meeting Outcome
+**Justin Williams — Project Manager**
+- Review the final Project 5 requirements.
+- Verify that the application demonstrates the required functionality.
+- Organize meeting minutes and project documentation.
+- Check the GitHub repository and prepare the submission link.
 
-The team confirmed that the CampusConnect prototype contained all required screens and that the navigation worked correctly. The prototype was ready for submission, with only the final repository files and Figma link needing to be uploaded.
+**Javian Mack — Technical Lead / Developer**
+- Review the final application code.
+- Check that required features function correctly.
+- Identify and address remaining technical issues.
+- Assist with final application verification.
+
+**Demetric Noble — UI/UX Designer / Documentation Lead**
+- Review the completed application's interface.
+- Check navigation and visual consistency.
+- Review supporting project documentation.
+- Assist with preparing the final submission materials.
+
+### Next Steps
+
+Complete the remaining documentation checks, verify the application's functionality, and submit the final GitHub repository link through GeorgiaView.
