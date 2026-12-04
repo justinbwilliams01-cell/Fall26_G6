@@ -75,6 +75,7 @@ Same as above
 
 Same as above
 
+<<<<<<< HEAD
 ## Project 2 – CampusConnect Prototype and Scrum
 
 For Project 2, Group 6 created and tested an interactive Figma prototype for CampusConnect. The prototype includes student accounts, a home screen, campus events, event details, student organizations, academic resources, notifications, and student profiles.
@@ -93,3 +94,47 @@ For Project 2, Group 6 created and tested an interactive Figma prototype for Cam
 [Open the CampusConnect Interactive Figma Prototype](https://www.figma.com/make/tYbGYcpvGw2PfaWqTRtHN4/CampusConnect-App-Prototype?t=2xIsEA25CxzFunmb-1)
 
 [Public Link](https://www.figma.com/make/tYbGYcpvGw2PfaWqTRtHN4/CampusConnect-App-Prototype?t=mDOfuWaeaEjEJEvR-1)
+
+## Project 2
+
+### Javian Mack
+
+  See [Javian Mack's Project 2](Project2/JavianMack/Fall26_G6-main/prototypes/prototype_description.md)
+
+### Demetric Noble
+
+  No submission
+
+### Justine Williams
+
+  See [Justine Williams' Project 2](Project2/JustineWilliams/Fall26_G6-main/prototype_description.md)
+
+
+
+
+## Project 3
+
+### Javian Mack
+
+  No submission
+
+### Demetric Noble
+
+ See [Demetric Noble's Project 3](Project3/DemetricNoble/project3.md)
+
+
+
+### Justin Williams
+
+ No submission
+
+## Project 4
+
+Project 4 contains my CampusConnect cloud architecture, Notification Service container description, necessary component files, database usage, Notifications table structure, and Scrum meeting minutes.
+
+- [Justin Williams – Project 4 Architecture](Project4/project4_Justin_Williams.md)
+- [Meeting 1 Minutes](Project4/minutes_1.md)
+- [Meeting 2 Minutes](Project4/minutes_2.md)
+- [Meeting 3 Minutes](Project4/minutes_3.md)
+  
+
